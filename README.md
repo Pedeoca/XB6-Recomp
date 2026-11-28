@@ -13,5 +13,13 @@ A Windows compatibility layer for GTA 6 (Xbox) using Windows Shims. The main goa
 
 Once everything is wired up, launching should just be a matter of having your official game files and running:
 
+Want to follow progress, report issues, or help out? Join the server:
+https://discord.gg/kA6Cc3dwn
+
+# Disclaimer
+This project is 100% free and open source.
+
+No game files, BIOS, or proprietary Microsoft/Xbox DLLs are included here. You need your own official copy of the game.
+
 ```bash
 xb6-recomp.exe --run
