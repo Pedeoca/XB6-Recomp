@@ -25,5 +25,9 @@ This project is 100% free and open source.
 
 No game files, BIOS, or proprietary Microsoft/Xbox DLLs are included here. You need your own official copy of the game
 
+The SDE for emulation is not made by XB6,it is a Intel feature that you can install on the launcher but it has all the credits to Intel.
+
+This project has NO affiliation with Rockstar Games or Take-Two.
+
 # It uses Mandy/Leonida as the principal part
  XB6 just make it runs on low-end PCs and make a easy launcher and setup!
