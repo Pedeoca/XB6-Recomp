@@ -1,3 +1,5 @@
+![Uploading Image.jpg…]()
+
 # XB6 RECOMP
 
 A Windows compatibility layer for GTA 6 (Xbox) using Windows Shims. The main goal here is to make the game boot and run natively on low-end PCs that normally wouldn't handle it, taking advantage of the shared x86-64 architecture between Xbox and Windows instead of relying on heavy emulation.
