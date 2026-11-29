@@ -1,4 +1,6 @@
-![Uploading Image.jpg…]()
+<p align="center">
+  <img src="logo.jpg" width="220" alt="XB6 RECOMP Logo">
+</p>
 
 # XB6 RECOMP
 
