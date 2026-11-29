@@ -4,30 +4,37 @@
 
 # XB6 RECOMP
 
-A Windows compatibility layer for GTA 6 (Xbox) using Windows Shims. The main goal here is to make the game boot and run natively on low-end PCs that normally wouldn't handle it, taking advantage of the shared x86-64 architecture between Xbox and Windows instead of relying on heavy emulation (If your PC is really bad,you NEED emulation).
+XB6 is a companion project for [Leonida / Mandy](https://github.com/ProjectLeonida/mandy), the open-source Xbox → PC port of GTA 6.
+Leonida does the heavy work (loader, Windows shims, RDNA2 → SPIR-V shaders, D3D12 → Vulkan).
+XB6 focuses on two things:
+
+- **Older PCs:** getting Leonida to run on hardware it doesn't support out of the box (for example, CPUs without AVX2, using Intel SDE emulation).
+- **Easy to use:** a simple launcher and setup, with readable logs.
 
 ## Current Status
 
-- **Xbox DLLs:** 99% translated into Windows Shims. ( By Leonida Principal part!)
-- **Booting:** The app already opens a window and runs the first few seconds (doesn't load into the actual game yet).
-- **Test Setup:** Tested and working so far on an **Intel Core i5-3470** with an **RX 580** (Intel CPUs only for now if your pc needs emulation).
-- **UI:** Currently reworking the interface to keep it simple and straightforward — no endless text guides or manual file pasting needed.
+- **Game:** not playable yet. Nothing loads into the actual game.
+- **Furthest point so far:** on the older Leonida base, a white game window stayed open for about 30 seconds before the game stopped on its own (Intel SDE + Vulkan backend).
+- **Test setup:** Intel Core i5-3470 (no AVX2, needs Intel SDE) + RX 580 2048SP. Only tested on Intel so far.
+- **Next:** testing the new Mandy base.
+- **Launcher:** in development.
 
-## Usage (Goal)
+## Usage
 
-Once everything is wired up, launching should just be a matter of having your official game files and running:
+Not available yet. When the launcher is ready, you will only need your own official copy of the game.
 
-Want to follow progress, report issues, or help out? Join the server:
-https://discord.gg/kA6Cc3dwn
+## Community
 
-# Disclaimer
-This project is 100% free and open source.
+Follow progress, report issues or help out: https://discord.gg/kA6Cc3dwn
 
-No game files, BIOS, or proprietary Microsoft/Xbox DLLs are included here. You need your own official copy of the game
+## Disclaimer
 
-The SDE for emulation is not made by XB6,it is a Intel feature that you can install on the launcher but it has all the credits to Intel.
+- XB6 is free and open source (GPL-3.0).
+- No game files, keys, or Microsoft/Xbox DLLs are included. You need your own official copy of the game. XB6 does not help you get it or unlock it.
+- Intel SDE is made by Intel and is not part of XB6. Download it from Intel's official site.
+- XB6 has no affiliation with Rockstar Games or Take-Two. Grand Theft Auto is a trademark of its owners.
 
-This project has NO affiliation with Rockstar Games or Take-Two.
+## Credits
 
-# It uses Mandy/Leonida as the principal part
- XB6 just make it runs on low-end PCs and make a easy launcher and setup!
+- [Leonida / Mandy](https://github.com/ProjectLeonida/mandy): the main part of this project (GPL-3.0), continuing NotRexed's original Leonida.
+- Intel SDE, by Intel.
