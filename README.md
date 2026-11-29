@@ -25,7 +25,8 @@ This project is 100% free and open source.
 
 No game files, BIOS, or proprietary Microsoft/Xbox DLLs are included here. You need your own official copy of the game
 
-# It uses Mandy/Leonida as the principal part,XB6 just make it runs on low-end PCs and make a easy launcher and setup!
+# It uses Mandy/Leonida as the principal part
+ XB6 just make it runs on low-end PCs and make a easy launcher and setup!
 
 ```bash
 xb6-recomp.exe --run
